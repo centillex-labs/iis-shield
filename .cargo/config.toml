@@ -1,0 +1,3 @@
+# A static executable: nothing to install beside it on the server.
+[target.'cfg(windows)']
+rustflags = ["-C", "target-feature=+crt-static"]
